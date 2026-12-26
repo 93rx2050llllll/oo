@@ -1,0 +1,6 @@
+{
+  "name": "ChainGPT AI Hub",
+  "description": "Explore ChainGPT's advanced AI tools tailored for Web3, blockchain, and crypto. Enhance your projects with AI-driven trading, NFT generation, and smart contract services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
